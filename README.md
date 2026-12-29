@@ -2,7 +2,11 @@
 
 # Eras | Play 11 College Football 27 seasons from 1995 to 2022
 
-KDen · Windows x64 · [Download Eras](https://github.com/fullyhusked/CFB-Eras/releases/latest)
+KDen · Windows x64
+
+## [Download only Eras-1.0.0.zip (163 MB)](https://github.com/fullyhusked/CFB-Eras/releases/download/v1.0.0/Eras-1.0.0.zip)
+
+**You only need one file from GitHub.** Skip the separate NCAA season ZIPs and the other files under Assets. Extract the app, open **Eras.exe**, choose a season and press **Get**. Eras downloads that season for you. Press **Start** when it’s ready.
 
 Pick a year from the shelf and start a dynasty with that season’s rosters, coaches, uniforms and rules. Take the 2013 season through the BCS, try the four-team playoff in 2014, or start in 2022 with NIL enabled. Each season includes a starting dynasty and a Play Now roster.
 
@@ -18,12 +22,11 @@ Pick a year from the shelf and start a dynasty with that season’s rosters, coa
 **Install from GitHub Releases**
 
 1. Install College Football 27 on PC and open Football Mod Manager once to set up the game. Close the game.
-2. Open the [GitHub release](https://github.com/fullyhusked/CFB-Eras/releases/tag/v1.0.0) and download **Eras-1.0.0.zip** under Assets. Extract the entire ZIP to a writable folder. Keep the two programs, look and classes together.
+2. Extract the entire app ZIP to a writable folder. Keep the two programs, look and classes together.
 3. Open **Eras.exe**, pick a season and press **Get**. Once the season is ready, press **Start**. Allow several minutes for the first launch. Broadcast Universe is optional for NCAA 14 and available separately in Football Mod Manager.
 4. In Load Dynasty, select the matching NCAAxx-OFFICIAL save. Save your career under a new name. Back up personal saves before editing.
 
-**Manual season install**  
-If Get is unavailable, create a folder named years beside Eras.exe and extract the season ZIP there. For NCAA 14, check for `years\ncaa14\year.json`. Close the game before using the save tools. Use offline single-player modes.
+Close the game before using the save tools. Use offline single-player modes.
 
 **Compatibility and troubleshooting**
 
@@ -39,6 +42,11 @@ First public edition with 11 season packs, per-season load orders, starting dyna
 
 
 
+<details>
+<summary>Only if Get fails — manual season downloads</summary>
+
+Download just the season you want. Create a folder named `years` beside `Eras.exe` and extract the season ZIP there. For NCAA 14, check for `years\ncaa14\year.json`.
+
 | Season | Download | Size |
 |---|---|---:|
 | 1995 | [NCAA 96](https://github.com/fullyhusked/CFB-Eras/releases/download/v1.0.0/ncaa96-1.0.0.zip) | 140 MB |
@@ -52,3 +60,5 @@ First public edition with 11 season packs, per-season load orders, starting dyna
 | 2015 | [NCAA 16](https://github.com/fullyhusked/CFB-Eras/releases/download/v1.0.0/ncaa16-1.0.0.zip) | 219 MB |
 | 2017 | [NCAA 18](https://github.com/fullyhusked/CFB-Eras/releases/download/v1.0.0/ncaa18-1.0.0.zip) | 160 MB |
 | 2022 | [NCAA 23](https://github.com/fullyhusked/CFB-Eras/releases/download/v1.0.0/ncaa23-1.0.0.zip) | 183 MB |
+
+</details>
