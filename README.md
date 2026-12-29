@@ -32,9 +32,13 @@ Close the game before using the save tools. Use offline single-player modes.
 
 CFBMods does not scan GitHub downloads. All seasons target PC build 4343401. Recruiting class import passed an in-game test according to the project notes. NCAA 23 New Dynasty settings, setup on a second PC and online updates still need confirmation. If a mod conflicts, turn off added community mods one at a time. Error details are in %LOCALAPPDATA%\Eras\errors.log.
 
-## All In One Dynasty credit
+## Credits
 
 Thanks to **JWDixon (JWDixon12)** for creating the original [All In One Dynasty Mod](https://www.cfbmods.com/mods/fae/32Tu1wuKF50W). I adapted AIO for Eras to turn off NIL in the pre-NIL seasons and match each season’s postseason format, including the BCS and the four-team playoff. NIL stays on for NCAA 23 (2022).
+
+**UtahUtes32 and JWDixon** created the 138 offensive playbooks from CFB07 v1.9.2 included in the 1997, 1998 and 2009 seasons. Their play lists also helped shape the Nebraska I-Option playbook.
+
+**Jacob** created [Protect College Sports Act Transfer Rules](https://www.cfbmods.com/mods/fae/6IidyI0PSeCw), which inspired the transfer portal tuning in Eras. His mod and DLL are not bundled.
 
 — KDen
 
