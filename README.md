@@ -8,6 +8,8 @@ KDen · Windows x64
 
 **You only need one file from GitHub.** Skip the separate NCAA season ZIPs and the other files under Assets. Extract the app, open **Eras.exe**, choose a season and press **Get**. Eras downloads that season for you. Press **Start** when it’s ready.
 
+[Join the CFB Eras Discord](https://discord.gg/FNMc9UacNV) for installation help, bug reports, and updates.
+
 Pick a year from the shelf and start a dynasty with that season’s rosters, coaches, uniforms and rules. Take the 2013 season through the BCS, try the four-team playoff in 2014, or start in 2022 with NIL enabled. Each season includes a starting dynasty and a Play Now roster.
 
 **Included seasons**  
