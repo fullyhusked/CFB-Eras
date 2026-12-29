@@ -32,9 +32,18 @@ Close the game before using the save tools. Use offline single-player modes.
 
 CFBMods does not scan GitHub downloads. All seasons target PC build 4343401. Recruiting class import passed an in-game test according to the project notes. NCAA 23 New Dynasty settings, setup on a second PC and online updates still need confirmation. If a mod conflicts, turn off added community mods one at a time. Error details are in %LOCALAPPDATA%\Eras\errors.log.
 
-**Credits**
+## Original mods and credits
 
-Built by KDen with contributions from the CFMC community. See the included mods for original credits.
+Eras was built by **KDen**. The historical editions build on the work of these creators.
+
+- **JWDixon (JWDixon12)** created the original [All In One Dynasty Mod](https://www.cfbmods.com/mods/fae/32Tu1wuKF50W). KDen adapted AIO for each season in Eras.
+- **ZEO** contributed artwork to the original AIO.
+- **TeamCrafters** provided the historical roster data used in the era builds.
+- **JWDixon and UtahUtes32** created the playbooks used in the 2007 Era Playbooks package.
+
+**Optional for NCAA 14** — [Broadcast Universe](https://www.cfbmods.com/mods/fae/YQuUXouiJ7Vs) by **Kam, Sinclair and Ducky** is available separately through Football Mod Manager.
+
+Thanks to the CFMC community and the creators of Football Asset Editor and Football Mod Manager.
 
 **Release notes · 1.0.0**
 
