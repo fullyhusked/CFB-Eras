@@ -26,11 +26,17 @@ Pick a year from the shelf and start a dynasty with that season’s rosters, coa
 3. Open **Eras.exe**, pick a season and press **Get**. Once the season is ready, press **Start**. Allow several minutes for the first launch. Broadcast Universe is optional for NCAA 14 and available separately in Football Mod Manager.
 4. In Load Dynasty, select the matching NCAAxx-OFFICIAL save. Save your career under a new name. Back up personal saves before editing.
 
-Close the game before using the save tools. Use offline single-player modes.
+## Safety and compatibility
+
+Use Eras for offline, single-player gameplay only. Close the game and back up your dynasty saves before using the customization tools. The app and its save tools are unsigned, so Windows SmartScreen may display a warning. CFBMods does not scan GitHub downloads. Future game updates may affect compatibility.
 
 **Compatibility and troubleshooting**
 
-CFBMods does not scan GitHub downloads. All seasons target PC build 4343401. Recruiting class import passed an in-game test according to the project notes. NCAA 23 New Dynasty settings, setup on a second PC and online updates still need confirmation. If a mod conflicts, turn off added community mods one at a time. Error details are in %LOCALAPPDATA%\Eras\errors.log.
+All seasons target PC build 4343401. Recruiting class import passed an in-game test according to the project notes. NCAA 23 New Dynasty settings, setup on a second PC and online updates still need confirmation. If a mod conflicts, turn off added community mods one at a time. Error details are in %LOCALAPPDATA%\Eras\errors.log.
+
+## Unofficial fan project
+
+Eras is an independent, fan-made project. It is not affiliated with or endorsed by EA Sports, the NCAA, any featured school or conference, or the original mod creators. All trademarks belong to their respective owners.
 
 ## Credits
 
